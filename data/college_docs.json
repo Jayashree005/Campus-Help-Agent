@@ -1,0 +1,94 @@
+{
+  "documents": [
+    {
+      "id": "doc_001",
+      "category": "Admissions",
+      "title": "Undergraduate Admission Policy 2025-26",
+      "content": "Admission to undergraduate programs is based on merit in qualifying examinations. Students must score a minimum of 60% in their 10+2 board exams. Application forms are available on the university portal from January 1 to March 31 each year. Required documents include: mark sheets, transfer certificate, character certificate, passport photos, and Aadhaar card. International students must additionally submit TOEFL/IELTS scores."
+    },
+    {
+      "id": "doc_002",
+      "category": "Admissions",
+      "title": "Postgraduate Admission Criteria",
+      "content": "PG admissions require a bachelor's degree with minimum 55% marks from a recognized university. Entrance exams such as GATE, NET, or the university's own entrance test are mandatory for technical programs. MBA admissions require CAT/MAT/XAT scores. Applications open from February 1 to April 30. Lateral entry is available for diploma holders with relevant experience."
+    },
+    {
+      "id": "doc_003",
+      "category": "Fee Structure",
+      "title": "Tuition Fee Schedule 2025-26",
+      "content": "B.Tech annual tuition fee: Rs. 85,000. BCA annual fee: Rs. 45,000. MBA annual fee: Rs. 1,20,000. M.Tech annual fee: Rs. 70,000. BBA annual fee: Rs. 50,000. B.Sc annual fee: Rs. 35,000. Fees are payable in two installments: 60% by July 31 and 40% by December 31. A late fee of Rs. 500 per day is charged after the due date. Fee can be paid online via the student portal or by DD in favor of the university."
+    },
+    {
+      "id": "doc_004",
+      "category": "Fee Structure",
+      "title": "Hostel and Mess Fee",
+      "content": "Hostel fee (per semester): Single occupancy Rs. 18,000, Double occupancy Rs. 12,000, Triple occupancy Rs. 9,000. Mess fee (per semester): Rs. 14,000 covering breakfast, lunch, and dinner. Electricity charges: actual consumption at Rs. 7 per unit. Hostel security deposit: Rs. 5,000 (refundable). Mess fee includes special diet options for students with medical needs upon request."
+    },
+    {
+      "id": "doc_005",
+      "category": "Exam Schedule",
+      "title": "Mid-Semester Examination Schedule",
+      "content": "Mid-semester exams (Cycle Test 1) are scheduled from August 20 to August 28. Cycle Test 2 is from October 15 to October 22. Each test covers topics from the first and second halves of the syllabus respectively. Each paper is of 50 marks and 90 minutes duration. Students must have a minimum 75% attendance to be eligible to write exams. Hall tickets are issued 3 days before the exam via the student portal."
+    },
+    {
+      "id": "doc_006",
+      "category": "Exam Schedule",
+      "title": "End-Semester Examination Guidelines",
+      "content": "End-semester exams are held in November (Odd semester) and April (Even semester). Each paper carries 100 marks with 3-hour duration. Practical exams are conducted in the last week before theory exams. A student must score a minimum of 40 marks out of 100 to pass. Grace marks of up to 5 may be awarded by the exam board. Re-examination (arrear exam) is conducted in June for failed subjects. Students must register for arrears within 10 days of result publication."
+    },
+    {
+      "id": "doc_007",
+      "category": "Hostel Rules",
+      "title": "Hostel Regulations and Code of Conduct",
+      "content": "Hostel timings: In-time for all students is 9:00 PM on weekdays and 10:00 PM on weekends. Overnight stay outside the hostel requires written permission from the warden and parent/guardian. Visitors are allowed only in the common room between 4:00 PM and 6:00 PM. Ragging of any kind is strictly prohibited and will result in immediate expulsion. Possession of alcohol, drugs, or weapons is a punishable offense. Students must maintain cleanliness in their rooms and common areas. Room inspections are conducted monthly by the warden."
+    },
+    {
+      "id": "doc_008",
+      "category": "Hostel Rules",
+      "title": "Hostel Allotment Process",
+      "content": "Hostel allotment is done on a first-come, first-served basis after fee payment. Students must fill the hostel application form available on the student portal. Priority is given to outstation students (distance > 50 km from campus). Students from the same state are grouped together where possible. Room change requests can be submitted once per semester to the chief warden. New students receive hostel orientation on the first day of the academic year."
+    },
+    {
+      "id": "doc_009",
+      "category": "Clubs and Activities",
+      "title": "Student Clubs and Organizations",
+      "content": "The university has 25+ active student clubs: Technical clubs include Coding Club, Robotics Club, AI/ML Club, Cybersecurity Club, and IEEE Student Branch. Cultural clubs include Dance Society, Music Band, Drama Club, and Fine Arts Club. Sports teams: Cricket, Football, Basketball, Volleyball, Chess, and Athletics. Social clubs: NSS (National Service Scheme), NCC, Environmental Club, and Entrepreneurship Cell. Each club meets every Saturday from 3:00 PM to 5:00 PM. Students can join up to 3 clubs."
+    },
+    {
+      "id": "doc_010",
+      "category": "Clubs and Activities",
+      "title": "Annual Fest and Events",
+      "content": "Techfest (annual technical symposium) is held in February. Culturals (annual cultural fest) is held in March. Sports Day is in January. Hackathon is organized in November by the Coding Club. Inter-college competitions are held throughout the year. Students can earn extra credits by participating in university-approved events. Each club receives an annual budget of Rs. 50,000 for organizing events. Event proposals must be submitted to the student affairs office 30 days in advance."
+    },
+    {
+      "id": "doc_011",
+      "category": "Library",
+      "title": "Library Rules and Timings",
+      "content": "The central library is open Monday to Saturday from 8:00 AM to 8:00 PM. Digital library access is available 24/7 via the student portal. Students can borrow up to 3 books for 14 days. A fine of Rs. 5 per day is charged for overdue books. Reference books cannot be taken out but can be read in the library. E-journals and research databases (IEEE Xplore, Scopus, JSTOR) are accessible on campus network. Lost books must be replaced or the student pays double the cost."
+    },
+    {
+      "id": "doc_012",
+      "category": "Scholarships",
+      "title": "Merit and Need-Based Scholarships",
+      "content": "University Merit Scholarship: Top 5% of each department receive 50% tuition fee waiver. Government Scholarship: SC/ST/OBC students are eligible for full fee reimbursement under state schemes. Sports Scholarship: National-level athletes receive Rs. 20,000 per year. Research Fellowship: PG students involved in research projects receive Rs. 8,000 per month stipend. Minority Scholarship: Available for students from minority communities with family income below Rs. 2 lakhs per year. Applications for all scholarships are due by September 15 each year."
+    },
+    {
+      "id": "doc_013",
+      "category": "Placements",
+      "title": "Campus Placement Information",
+      "content": "The Training and Placement Cell (TPC) facilitates campus recruitment. Pre-placement training includes aptitude, technical, and soft skills sessions from 3rd year onwards. Top recruiters include TCS, Infosys, Wipro, Cognizant, Accenture, Amazon, Zoho, and HCL. Average package: Rs. 4.5 LPA. Highest package: Rs. 18 LPA. Placement eligibility: minimum 60% marks with no active backlogs. Students can attend a maximum of 5 company drives. Placement season runs from September to March."
+    },
+    {
+      "id": "doc_014",
+      "category": "Health",
+      "title": "Campus Health and Medical Facilities",
+      "content": "The university health center is open 24/7 with a resident doctor and nursing staff. Free consultation and basic medicines are provided to all students. For serious illnesses, students are referred to the partner hospital (City General Hospital, 3 km from campus). Health insurance of Rs. 1,00,000 per year is provided to all students (included in fee). Mental health counseling is available every Tuesday and Thursday from 10 AM to 4 PM. Students must register at the health center within the first week of joining."
+    },
+    {
+      "id": "doc_015",
+      "category": "Academic Policies",
+      "title": "Attendance and Leave Policy",
+      "content": "Minimum 75% attendance is mandatory in each subject to appear for end-semester exams. Medical leave supported by a valid medical certificate from a registered doctor is counted as duty leave (maximum 10 days per semester). On-duty leave is granted for participation in university-approved events. Students with attendance below 75% will be detained and must repeat the subject. Attendance is updated weekly on the student portal. Parents are notified via SMS when attendance falls below 80%."
+    }
+  ]
+}
